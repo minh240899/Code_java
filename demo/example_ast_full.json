@@ -1,0 +1,376 @@
+{
+  "type": "CompilationUnit",
+  "position": {
+    "line": null,
+    "column": null
+  },
+  "package": {
+    "type": "PackageDeclaration",
+    "position": {
+      "line": 1,
+      "column": 9
+    },
+    "name": "demo",
+    "annotations": null,
+    "documentation": null,
+    "modifiers": null
+  },
+  "types": [
+    {
+      "type": "ClassDeclaration",
+      "position": {
+        "line": 5,
+        "column": 8
+      },
+      "name": "Example",
+      "documentation": null,
+      "modifiers": [
+        "public"
+      ],
+      "body": [
+        {
+          "type": {
+            "type": "ReferenceType",
+            "position": {
+              "line": null,
+              "column": null
+            },
+            "name": "String",
+            "dimensions": [],
+            "arguments": null,
+            "sub_type": null
+          },
+          "position": {
+            "line": 6,
+            "column": 13
+          },
+          "documentation": null,
+          "modifiers": [
+            "private"
+          ],
+          "declarators": [
+            {
+              "type": "VariableDeclarator",
+              "position": {
+                "line": null,
+                "column": null
+              },
+              "name": "name",
+              "dimensions": [],
+              "initializer": null
+            }
+          ],
+          "annotations": []
+        },
+        {
+          "type": "ConstructorDeclaration",
+          "position": {
+            "line": 8,
+            "column": 12
+          },
+          "name": "Example",
+          "documentation": null,
+          "throws": null,
+          "modifiers": [
+            "public"
+          ],
+          "body": [
+            {
+              "type": "StatementExpression",
+              "position": {
+                "line": 9,
+                "column": 9
+              },
+              "label": null,
+              "expression": {
+                "type": "=",
+                "position": {
+                  "line": null,
+                  "column": null
+                },
+                "value": {
+                  "type": "MemberReference",
+                  "position": {
+                    "line": 9,
+                    "column": 21
+                  },
+                  "qualifier": "",
+                  "postfix_operators": [],
+                  "member": "name",
+                  "prefix_operators": [],
+                  "selectors": []
+                },
+                "expressionl": {
+                  "type": "This",
+                  "position": {
+                    "line": null,
+                    "column": null
+                  },
+                  "qualifier": null,
+                  "postfix_operators": [],
+                  "prefix_operators": [],
+                  "selectors": [
+                    {
+                      "type": "MemberReference",
+                      "position": {
+                        "line": 9,
+                        "column": 13
+                      },
+                      "qualifier": null,
+                      "postfix_operators": null,
+                      "member": "name",
+                      "prefix_operators": null,
+                      "selectors": null
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "type_parameters": null,
+          "annotations": [],
+          "parameters": [
+            {
+              "type": {
+                "type": "ReferenceType",
+                "position": {
+                  "line": null,
+                  "column": null
+                },
+                "name": "String",
+                "dimensions": [],
+                "arguments": null,
+                "sub_type": null
+              },
+              "position": {
+                "line": 8,
+                "column": 20
+              },
+              "name": "name",
+              "modifiers": [],
+              "varargs": false,
+              "annotations": []
+            }
+          ]
+        },
+        {
+          "type": "MethodDeclaration",
+          "position": {
+            "line": 12,
+            "column": 12
+          },
+          "name": "sayHello",
+          "documentation": null,
+          "parameters": [],
+          "throws": null,
+          "modifiers": [
+            "public"
+          ],
+          "body": [
+            {
+              "type": "StatementExpression",
+              "position": {
+                "line": 13,
+                "column": 9
+              },
+              "label": null,
+              "expression": {
+                "type": "MethodInvocation",
+                "position": {
+                  "line": 13,
+                  "column": 9
+                },
+                "qualifier": "System.out",
+                "postfix_operators": [],
+                "arguments": [
+                  {
+                    "type": "BinaryOperation",
+                    "position": {
+                      "line": null,
+                      "column": null
+                    },
+                    "operator": "+",
+                    "operandl": {
+                      "type": "BinaryOperation",
+                      "position": {
+                        "line": null,
+                        "column": null
+                      },
+                      "operator": "+",
+                      "operandl": {
+                        "type": "Literal",
+                        "position": {
+                          "line": 13,
+                          "column": 28
+                        },
+                        "qualifier": null,
+                        "postfix_operators": [],
+                        "value": "\"Hello, \"",
+                        "prefix_operators": [],
+                        "selectors": []
+                      },
+                      "operandr": {
+                        "type": "MemberReference",
+                        "position": {
+                          "line": 13,
+                          "column": 40
+                        },
+                        "qualifier": "",
+                        "postfix_operators": [],
+                        "member": "name",
+                        "prefix_operators": [],
+                        "selectors": []
+                      }
+                    },
+                    "operandr": {
+                      "type": "Literal",
+                      "position": {
+                        "line": 13,
+                        "column": 47
+                      },
+                      "qualifier": null,
+                      "postfix_operators": [],
+                      "value": "\"!\"",
+                      "prefix_operators": [],
+                      "selectors": []
+                    }
+                  }
+                ],
+                "type_arguments": null,
+                "member": "println",
+                "prefix_operators": [],
+                "selectors": []
+              }
+            }
+          ],
+          "type_parameters": null,
+          "annotations": [],
+          "return_type": null
+        },
+        {
+          "type": "MethodDeclaration",
+          "position": {
+            "line": 16,
+            "column": 19
+          },
+          "name": "add",
+          "documentation": null,
+          "parameters": [
+            {
+              "type": {
+                "type": "BasicType",
+                "position": {
+                  "line": null,
+                  "column": null
+                },
+                "name": "int",
+                "dimensions": []
+              },
+              "position": {
+                "line": 16,
+                "column": 27
+              },
+              "name": "a",
+              "modifiers": [],
+              "varargs": false,
+              "annotations": []
+            },
+            {
+              "type": {
+                "type": "BasicType",
+                "position": {
+                  "line": null,
+                  "column": null
+                },
+                "name": "int",
+                "dimensions": []
+              },
+              "position": {
+                "line": 16,
+                "column": 34
+              },
+              "name": "b",
+              "modifiers": [],
+              "varargs": false,
+              "annotations": []
+            }
+          ],
+          "throws": null,
+          "modifiers": [
+            "public",
+            "static"
+          ],
+          "body": [
+            {
+              "type": "ReturnStatement",
+              "position": {
+                "line": 17,
+                "column": 9
+              },
+              "label": null,
+              "expression": {
+                "type": "BinaryOperation",
+                "position": {
+                  "line": null,
+                  "column": null
+                },
+                "operator": "+",
+                "operandl": {
+                  "type": "MemberReference",
+                  "position": {
+                    "line": 17,
+                    "column": 16
+                  },
+                  "qualifier": "",
+                  "postfix_operators": [],
+                  "member": "a",
+                  "prefix_operators": [],
+                  "selectors": []
+                },
+                "operandr": {
+                  "type": "MemberReference",
+                  "position": {
+                    "line": 17,
+                    "column": 20
+                  },
+                  "qualifier": "",
+                  "postfix_operators": [],
+                  "member": "b",
+                  "prefix_operators": [],
+                  "selectors": []
+                }
+              }
+            }
+          ],
+          "type_parameters": null,
+          "annotations": [],
+          "return_type": {
+            "type": "BasicType",
+            "position": {
+              "line": null,
+              "column": null
+            },
+            "name": "int",
+            "dimensions": []
+          }
+        }
+      ],
+      "type_parameters": null,
+      "implements": null,
+      "annotations": [],
+      "extends": null
+    }
+  ],
+  "imports": [
+    {
+      "type": "Import",
+      "position": {
+        "line": 3,
+        "column": 1
+      },
+      "path": "java.util.List",
+      "static": false,
+      "wildcard": false
+    }
+  ]
+}
